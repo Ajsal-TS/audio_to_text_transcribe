@@ -16,7 +16,7 @@ app.get("/", (req, res) => {
 });
 
 
-// POST /transcribe
+// POST /transcribes
 app.post("/transcribe", async (req, res) => {
   try {
     const { base64Audio, apiKey } = req.body;

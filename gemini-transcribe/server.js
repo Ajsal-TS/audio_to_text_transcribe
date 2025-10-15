@@ -15,6 +15,7 @@ app.get("/", (req, res) => {
   res.json({ message: "Audio Transcription API is running 🚀" });
 });
 
+
 // POST /transcribe
 app.post("/transcribe", async (req, res) => {
   try {
